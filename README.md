@@ -1,5 +1,7 @@
 # TULALIT
 
+<img src="https://pbs.twimg.com/media/G8yn7DMbQAA-HuL?format=jpg&name=large" alt="Unity" width="300">
+
 TULALIT adalah proyek game 2D yang dibuat menggunakan Unity. Proyek ini masih dalam tahap pengembangan awal.
 
 ## Tentang Proyek
