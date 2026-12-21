@@ -1,0 +1,1211 @@
+fileFormatVersion: 2
+guid: 54f498456fe518c45ba0966d1fdcd3aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4787745429807891527
+    second: efek_api_roket_rudal_0
+  - first:
+      213: 4246406532758805469
+    second: efek_api_roket_rudal_1
+  - first:
+      213: 7521878957863964607
+    second: efek_api_roket_rudal_2
+  - first:
+      213: 521423589489855572
+    second: efek_api_roket_rudal_3
+  - first:
+      213: -7213650467452679513
+    second: efek_api_roket_rudal_4
+  - first:
+      213: -1281239352737788628
+    second: efek_api_roket_rudal_5
+  - first:
+      213: 2057430885477527416
+    second: efek_api_roket_rudal_6
+  - first:
+      213: 7621083236723934251
+    second: efek_api_roket_rudal_7
+  - first:
+      213: 3181690408561106819
+    second: efek_api_roket_rudal_8
+  - first:
+      213: 7483911121612324606
+    second: efek_api_roket_rudal_9
+  - first:
+      213: -4167956470428063256
+    second: efek_api_roket_rudal_10
+  - first:
+      213: 3513062285980313612
+    second: efek_api_roket_rudal_11
+  - first:
+      213: -48096673478302422
+    second: efek_api_roket_rudal_12
+  - first:
+      213: 7420889835299634850
+    second: efek_api_roket_rudal_13
+  - first:
+      213: 3004482739344774095
+    second: efek_api_roket_rudal_14
+  - first:
+      213: 3572897106608634010
+    second: efek_api_roket_rudal_15
+  - first:
+      213: 1287747683782879513
+    second: efek_api_roket_rudal_16
+  - first:
+      213: 9215083867608428300
+    second: efek_api_roket_rudal_17
+  - first:
+      213: -3071075829525442833
+    second: efek_api_roket_rudal_18
+  - first:
+      213: -1374846305179060127
+    second: efek_api_roket_rudal_19
+  - first:
+      213: -6761238776834132620
+    second: efek_api_roket_rudal_20
+  - first:
+      213: 2652051768218415987
+    second: efek_api_roket_rudal_21
+  - first:
+      213: -4283924659951896900
+    second: efek_api_roket_rudal_22
+  - first:
+      213: 5476178625840480978
+    second: efek_api_roket_rudal_23
+  - first:
+      213: 7387264156256419227
+    second: efek_api_roket_rudal_24
+  - first:
+      213: 1816165859901946476
+    second: efek_api_roket_rudal_25
+  - first:
+      213: 2797204389358727630
+    second: efek_api_roket_rudal_26
+  - first:
+      213: -5821967137021300088
+    second: efek_api_roket_rudal_27
+  - first:
+      213: -6644030756055056890
+    second: efek_api_roket_rudal_28
+  - first:
+      213: 391434069891659716
+    second: efek_api_roket_rudal_29
+  - first:
+      213: 5122052418668709176
+    second: efek_api_roket_rudal_30
+  - first:
+      213: -5950010807298165058
+    second: efek_api_roket_rudal_31
+  - first:
+      213: -5324053219972476903
+    second: efek_api_roket_rudal_32
+  - first:
+      213: -714101680351520747
+    second: efek_api_roket_rudal_33
+  - first:
+      213: -7461340516412491782
+    second: efek_api_roket_rudal_34
+  - first:
+      213: -5947316101291632079
+    second: efek_api_roket_rudal_35
+  - first:
+      213: 3041393065110640986
+    second: efek_api_roket_rudal_36
+  - first:
+      213: -8817891761953766987
+    second: efek_api_roket_rudal_37
+  - first:
+      213: -8886136079461644821
+    second: efek_api_roket_rudal_38
+  - first:
+      213: 2546196176700020836
+    second: efek_api_roket_rudal_39
+  - first:
+      213: -2647840773947728529
+    second: efek_api_roket_rudal_40
+  - first:
+      213: -4968163113187786797
+    second: efek_api_roket_rudal_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 611
+        width: 262
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74403b21a1d717240800000000000000
+      internalID: 4787745429807891527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_1
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 605
+        width: 32
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb9cfc3e344eea30800000000000000
+      internalID: 4246406532758805469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_2
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 605
+        width: 37
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf87fe3f05136860800000000000000
+      internalID: 7521878957863964607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_3
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 651
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c4d05fdf77c3700800000000000000
+      internalID: 521423589489855572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_4
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 605
+        width: 41
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa07a19e17f3eb90800000000000000
+      internalID: -7213650467452679513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_5
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 605
+        width: 68
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d00d3d89f183ee0800000000000000
+      internalID: -1281239352737788628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_6
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 601
+        width: 48
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f2ec65d767d8c10800000000000000
+      internalID: 2057430885477527416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_7
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 627
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b244d9853d683c960800000000000000
+      internalID: 7621083236723934251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_8
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 469
+        width: 26
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f5d8bb192a72c20800000000000000
+      internalID: 3181690408561106819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_9
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 469
+        width: 31
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe3c4e73813cd760800000000000000
+      internalID: 7483911121612324606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_10
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 464
+        width: 37
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e928d44ca17826c0800000000000000
+      internalID: -4167956470428063256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_11
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 464
+        width: 41
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08adad3987e0c030800000000000000
+      internalID: 3513062285980313612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_12
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 461
+        width: 42
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25a27e8450255ff0800000000000000
+      internalID: -48096673478302422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_13
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 505
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae7756dcfb4cf660800000000000000
+      internalID: 7420889835299634850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_14
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 462
+        width: 42
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3107c022112b920800000000000000
+      internalID: 3004482739344774095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_15
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 519
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98bd6a0dfa759130800000000000000
+      internalID: 3572897106608634010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_16
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 498
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919e53412bffed110800000000000000
+      internalID: 1287747683782879513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_17
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 496
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0fab3834fd82ef70800000000000000
+      internalID: 9215083867608428300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_18
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 464
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee09d6edc85165d0800000000000000
+      internalID: -3071075829525442833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_19
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 322
+        width: 268
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1683b07d1909bece0800000000000000
+      internalID: -1374846305179060127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_20
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 324
+        width: 36
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4757431b7214b22a0800000000000000
+      internalID: -6761238776834132620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_21
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 322
+        width: 48
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373fa92380bfdc420800000000000000
+      internalID: 2652051768218415987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_22
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 321
+        width: 47
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6f70f08317c84c0800000000000000
+      internalID: -4283924659951896900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_23
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 319
+        width: 51
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d20fc7327b4ffb40800000000000000
+      internalID: 5476178625840480978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_24
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 321
+        width: 49
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9db3a75c95d48660800000000000000
+      internalID: 7387264156256419227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_25
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 186
+        width: 37
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ab5a42a31543910800000000000000
+      internalID: 1816165859901946476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_26
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 182
+        width: 35
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1f3e7629aa1d620800000000000000
+      internalID: 2797204389358727630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_27
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 181
+        width: 41
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882f8d72cb7343fa0800000000000000
+      internalID: -5821967137021300088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_28
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 180
+        width: 40
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e719c9a39abc3a0800000000000000
+      internalID: -6644030756055056890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_29
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 178
+        width: 54
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7b0e07637ae6500800000000000000
+      internalID: 391434069891659716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_30
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 180
+        width: 49
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835cda7798f251740800000000000000
+      internalID: 5122052418668709176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_31
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 44
+        width: 27
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6f14df1b05d6da0800000000000000
+      internalID: -5950010807298165058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_32
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 5
+        width: 98
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9101442fdc92d16b0800000000000000
+      internalID: -5324053219972476903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_33
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 81
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51853212e400716f0800000000000000
+      internalID: -714101680351520747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_34
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 37
+        width: 40
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7f00b055ef37890800000000000000
+      internalID: -7461340516412491782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_35
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 33
+        width: 43
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a1d8f1483e67da0800000000000000
+      internalID: -5947316101291632079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_36
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 39
+        width: 45
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a599144f0e2353a20800000000000000
+      internalID: 3041393065110640986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_37
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 81
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b107e4692e80a580800000000000000
+      internalID: -8817891761953766987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_38
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 39
+        width: 47
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be508e5015a1ea480800000000000000
+      internalID: -8886136079461644821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_39
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 68
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46899a0bee7e55320800000000000000
+      internalID: 2546196176700020836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_40
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 73
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ddc0f48daf04bd0800000000000000
+      internalID: -2647840773947728529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_api_roket_rudal_41
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 39
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df3e3498f98d0bb0800000000000000
+      internalID: -4968163113187786797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      efek_api_roket_rudal_0: 4787745429807891527
+      efek_api_roket_rudal_1: 4246406532758805469
+      efek_api_roket_rudal_10: -4167956470428063256
+      efek_api_roket_rudal_11: 3513062285980313612
+      efek_api_roket_rudal_12: -48096673478302422
+      efek_api_roket_rudal_13: 7420889835299634850
+      efek_api_roket_rudal_14: 3004482739344774095
+      efek_api_roket_rudal_15: 3572897106608634010
+      efek_api_roket_rudal_16: 1287747683782879513
+      efek_api_roket_rudal_17: 9215083867608428300
+      efek_api_roket_rudal_18: -3071075829525442833
+      efek_api_roket_rudal_19: -1374846305179060127
+      efek_api_roket_rudal_2: 7521878957863964607
+      efek_api_roket_rudal_20: -6761238776834132620
+      efek_api_roket_rudal_21: 2652051768218415987
+      efek_api_roket_rudal_22: -4283924659951896900
+      efek_api_roket_rudal_23: 5476178625840480978
+      efek_api_roket_rudal_24: 7387264156256419227
+      efek_api_roket_rudal_25: 1816165859901946476
+      efek_api_roket_rudal_26: 2797204389358727630
+      efek_api_roket_rudal_27: -5821967137021300088
+      efek_api_roket_rudal_28: -6644030756055056890
+      efek_api_roket_rudal_29: 391434069891659716
+      efek_api_roket_rudal_3: 521423589489855572
+      efek_api_roket_rudal_30: 5122052418668709176
+      efek_api_roket_rudal_31: -5950010807298165058
+      efek_api_roket_rudal_32: -5324053219972476903
+      efek_api_roket_rudal_33: -714101680351520747
+      efek_api_roket_rudal_34: -7461340516412491782
+      efek_api_roket_rudal_35: -5947316101291632079
+      efek_api_roket_rudal_36: 3041393065110640986
+      efek_api_roket_rudal_37: -8817891761953766987
+      efek_api_roket_rudal_38: -8886136079461644821
+      efek_api_roket_rudal_39: 2546196176700020836
+      efek_api_roket_rudal_4: -7213650467452679513
+      efek_api_roket_rudal_40: -2647840773947728529
+      efek_api_roket_rudal_41: -4968163113187786797
+      efek_api_roket_rudal_5: -1281239352737788628
+      efek_api_roket_rudal_6: 2057430885477527416
+      efek_api_roket_rudal_7: 7621083236723934251
+      efek_api_roket_rudal_8: 3181690408561106819
+      efek_api_roket_rudal_9: 7483911121612324606
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

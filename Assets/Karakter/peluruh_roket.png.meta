@@ -1,0 +1,2251 @@
+fileFormatVersion: 2
+guid: f30a18324f94c0f4b8a3a8efdd8d4162
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7578717428118299479
+    second: peluruh_roket_0
+  - first:
+      213: 669976124915025104
+    second: peluruh_roket_1
+  - first:
+      213: -697319532791663060
+    second: peluruh_roket_2
+  - first:
+      213: -8127198033549140487
+    second: peluruh_roket_3
+  - first:
+      213: 6435383410422407392
+    second: peluruh_roket_4
+  - first:
+      213: 6259961426959119032
+    second: peluruh_roket_5
+  - first:
+      213: -9179246751722828709
+    second: peluruh_roket_6
+  - first:
+      213: 5488598182936198997
+    second: peluruh_roket_7
+  - first:
+      213: 3424271673738942759
+    second: peluruh_roket_8
+  - first:
+      213: 6768726970328719968
+    second: peluruh_roket_9
+  - first:
+      213: -7705003998841947467
+    second: peluruh_roket_10
+  - first:
+      213: -8620867315087354561
+    second: peluruh_roket_11
+  - first:
+      213: 1662848486448045130
+    second: peluruh_roket_12
+  - first:
+      213: 1951082213486933113
+    second: peluruh_roket_13
+  - first:
+      213: -3839021861850337910
+    second: peluruh_roket_14
+  - first:
+      213: 1184328330792840807
+    second: peluruh_roket_15
+  - first:
+      213: -1204197192831577535
+    second: peluruh_roket_16
+  - first:
+      213: 180359810077289490
+    second: peluruh_roket_17
+  - first:
+      213: -6211354273019648061
+    second: peluruh_roket_18
+  - first:
+      213: -5119291650884052446
+    second: peluruh_roket_19
+  - first:
+      213: 1319241012217927118
+    second: peluruh_roket_20
+  - first:
+      213: -7698294077838592871
+    second: peluruh_roket_21
+  - first:
+      213: -7712402639865941025
+    second: peluruh_roket_22
+  - first:
+      213: -597100321162488095
+    second: peluruh_roket_23
+  - first:
+      213: 3027321479028483813
+    second: peluruh_roket_24
+  - first:
+      213: 1842558600243949049
+    second: peluruh_roket_25
+  - first:
+      213: 1154144232225180651
+    second: peluruh_roket_26
+  - first:
+      213: 8122621902806642041
+    second: peluruh_roket_27
+  - first:
+      213: 8952616577349907761
+    second: peluruh_roket_28
+  - first:
+      213: -2835092878668916584
+    second: peluruh_roket_29
+  - first:
+      213: 7675506742683415263
+    second: peluruh_roket_30
+  - first:
+      213: -3394659125894593120
+    second: peluruh_roket_31
+  - first:
+      213: -5240478618810576237
+    second: peluruh_roket_32
+  - first:
+      213: 1255937033734697363
+    second: peluruh_roket_33
+  - first:
+      213: -8213190181941700924
+    second: peluruh_roket_34
+  - first:
+      213: -17456088645494890
+    second: peluruh_roket_35
+  - first:
+      213: -7323157939779870265
+    second: peluruh_roket_36
+  - first:
+      213: 313377341105523414
+    second: peluruh_roket_37
+  - first:
+      213: 7283967147275042761
+    second: peluruh_roket_38
+  - first:
+      213: -4465967250042751116
+    second: peluruh_roket_39
+  - first:
+      213: -3824098327422324926
+    second: peluruh_roket_40
+  - first:
+      213: -2585454180068435700
+    second: peluruh_roket_41
+  - first:
+      213: -7583216868227109598
+    second: peluruh_roket_42
+  - first:
+      213: 1842648425562303629
+    second: peluruh_roket_43
+  - first:
+      213: 5430201690158788900
+    second: peluruh_roket_44
+  - first:
+      213: -3666878252184976874
+    second: peluruh_roket_45
+  - first:
+      213: 910328133400061931
+    second: peluruh_roket_46
+  - first:
+      213: -2600248515965939494
+    second: peluruh_roket_47
+  - first:
+      213: 7314353765601850964
+    second: peluruh_roket_48
+  - first:
+      213: 5120278404893286231
+    second: peluruh_roket_49
+  - first:
+      213: 743946595531834561
+    second: peluruh_roket_50
+  - first:
+      213: 1179413685607175752
+    second: peluruh_roket_51
+  - first:
+      213: -8656190226851242618
+    second: peluruh_roket_52
+  - first:
+      213: 6676586252438302639
+    second: peluruh_roket_53
+  - first:
+      213: 5898183976765569201
+    second: peluruh_roket_54
+  - first:
+      213: -2500364265155788884
+    second: peluruh_roket_55
+  - first:
+      213: -4546777186109706440
+    second: peluruh_roket_56
+  - first:
+      213: 6972955604689661541
+    second: peluruh_roket_57
+  - first:
+      213: -7179740499874554091
+    second: peluruh_roket_58
+  - first:
+      213: 4816880919011782168
+    second: peluruh_roket_59
+  - first:
+      213: -4865486164081361227
+    second: peluruh_roket_60
+  - first:
+      213: 7623405112935269923
+    second: peluruh_roket_61
+  - first:
+      213: 6406732812917429477
+    second: peluruh_roket_62
+  - first:
+      213: 5336950483365710468
+    second: peluruh_roket_63
+  - first:
+      213: -3880799658800691735
+    second: peluruh_roket_64
+  - first:
+      213: -6971912371688621351
+    second: peluruh_roket_65
+  - first:
+      213: 3517601622769396277
+    second: peluruh_roket_66
+  - first:
+      213: -833376312141589004
+    second: peluruh_roket_67
+  - first:
+      213: -5988670403164847547
+    second: peluruh_roket_68
+  - first:
+      213: -6348031045989353566
+    second: peluruh_roket_69
+  - first:
+      213: 7878882984262070559
+    second: peluruh_roket_70
+  - first:
+      213: -85234510086206975
+    second: peluruh_roket_71
+  - first:
+      213: -7526731729178751511
+    second: peluruh_roket_72
+  - first:
+      213: -485839125444306617
+    second: peluruh_roket_73
+  - first:
+      213: 6406653139167063199
+    second: peluruh_roket_74
+  - first:
+      213: 1774044788417659266
+    second: peluruh_roket_75
+  - first:
+      213: 5987719878142585113
+    second: peluruh_roket_76
+  - first:
+      213: 2835051709610129289
+    second: peluruh_roket_77
+  - first:
+      213: -8631300841676928204
+    second: peluruh_roket_78
+  - first:
+      213: 6059131070717561478
+    second: peluruh_roket_79
+  - first:
+      213: -6497155103063499156
+    second: peluruh_roket_80
+  - first:
+      213: -5602753532811831577
+    second: peluruh_roket_81
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: peluruh_roket_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 626
+        width: 94
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac52f327acf2d690800000000000000
+      internalID: -7578717428118299479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_1
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 613
+        width: 30
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d48d856cbb3c4900800000000000000
+      internalID: 669976124915025104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_2
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 613
+        width: 37
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26f209549f9256f0800000000000000
+      internalID: -697319532791663060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_3
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 610
+        width: 143
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fddc0fb274663f80800000000000000
+      internalID: -8127198033549140487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_4
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 611
+        width: 50
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e06bab9d131f4950800000000000000
+      internalID: 6435383410422407392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_5
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 608
+        width: 31
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2bb8940c9dfd650800000000000000
+      internalID: 6259961426959119032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_6
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 611
+        width: 31
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c07e986b3cc9080800000000000000
+      internalID: -9179246751722828709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_7
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 397
+        width: 63
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f34c0b7fa6b2c40800000000000000
+      internalID: 5488598182936198997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_8
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 390
+        width: 63
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72954a7d1f4758f20800000000000000
+      internalID: 3424271673738942759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_9
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 390
+        width: 76
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062ac0831595fed50800000000000000
+      internalID: 6768726970328719968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_10
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 390
+        width: 81
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5babf089fa3521590800000000000000
+      internalID: -7705003998841947467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_11
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 390
+        width: 65
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35517c2ad68c5880800000000000000
+      internalID: -8620867315087354561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_12
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 223
+        width: 117
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c180663ef931710800000000000000
+      internalID: 1662848486448045130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_13
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 211
+        width: 146
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974b8769fe2a31b10800000000000000
+      internalID: 1951082213486933113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_14
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 224
+        width: 134
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8da377e4fd09bac0800000000000000
+      internalID: -3839021861850337910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_15
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 326
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ea65e87549f6010800000000000000
+      internalID: 1184328330792840807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_16
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 295
+        width: 43
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14250c18805d94fe0800000000000000
+      internalID: -1204197192831577535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_17
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 295
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ce96baa44c08200800000000000000
+      internalID: 180359810077289490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_18
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 327
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c72f86a236dcc9a0800000000000000
+      internalID: -6211354273019648061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_19
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 320
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ade6fdd5f94f8b0800000000000000
+      internalID: -5119291650884052446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_20
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 247
+        width: 148
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5506206b2ee4210800000000000000
+      internalID: 1319241012217927118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_21
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 264
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994ffe1d25a2a2590800000000000000
+      internalID: -7698294077838592871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_22
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 295
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd3710e39aa08f490800000000000000
+      internalID: -7712402639865941025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_23
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 288
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e696d5eb6ca6b7f0800000000000000
+      internalID: -597100321162488095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_24
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 293
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6276288d4330a20800000000000000
+      internalID: 3027321479028483813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_25
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 303
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fda16dd845129910800000000000000
+      internalID: 1842558600243949049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_26
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 234
+        width: 53
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb09557018540010800000000000000
+      internalID: 1154144232225180651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_27
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 259
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97de899c59959b070800000000000000
+      internalID: 8122621902806642041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_28
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 266
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135f63718551e3c70800000000000000
+      internalID: 8952616577349907761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_29
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 279
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89813bd3c0ab7a8d0800000000000000
+      internalID: -2835092878668916584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_30
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 275
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2b2c447b0e48a60800000000000000
+      internalID: 7675506742683415263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_31
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 262
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5c38bb28fb3e0d0800000000000000
+      internalID: -3394659125894593120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_32
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 224
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39214c026741647b0800000000000000
+      internalID: -5240478618810576237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_33
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 247
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391b304f31cfd6110800000000000000
+      internalID: 1255937033734697363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_34
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 264
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c693ac7b03e40e80800000000000000
+      internalID: -8213190181941700924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_35
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 248
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6971e15a7cbf1cff0800000000000000
+      internalID: -17456088645494890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_36
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 263
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1e65d47aaee5a90800000000000000
+      internalID: -7323157939779870265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_37
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 221
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da40490807595400800000000000000
+      internalID: 313377341105523414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_38
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 229
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cfb1f04789d51560800000000000000
+      internalID: 7283967147275042761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_39
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 226
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4777ca2a272b502c0800000000000000
+      internalID: -4465967250042751116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_40
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 236
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24fa3d705d21eeac0800000000000000
+      internalID: -3824098327422324926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_41
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 228
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09d8fd1f1f9e1cd0800000000000000
+      internalID: -2585454180068435700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_42
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 224
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22da29a9f6003c690800000000000000
+      internalID: -7583216868227109598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_43
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 16
+        width: 182
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ce293faf6629910800000000000000
+      internalID: 1842648425562303629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_44
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 0
+        width: 176
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421f3a0baa3fb5b40800000000000000
+      internalID: 5430201690158788900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_45
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 179
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612c8e758a1ac1dc0800000000000000
+      internalID: -3666878252184976874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_46
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 0
+        width: 187
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7ea5c3d9222ac00800000000000000
+      internalID: 910328133400061931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_47
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 0
+        width: 184
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad01d1e50cf0aebd0800000000000000
+      internalID: -2600248515965939494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_48
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 26
+        width: 164
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4563d382ffdc18560800000000000000
+      internalID: 7314353765601850964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_49
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 168
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f94c2b412ee0740800000000000000
+      internalID: 5120278404893286231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_50
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 148
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4498eac77035a00800000000000000
+      internalID: 743946595531834561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_51
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 147
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84699dd8f7e1e5010800000000000000
+      internalID: 1179413685607175752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_52
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 153
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68dd254e9d80fd780800000000000000
+      internalID: -8656190226851242618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_53
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 124
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf67d092dff7ac50800000000000000
+      internalID: 6676586252438302639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_54
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 131
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b83303b31f8ad150800000000000000
+      internalID: 5898183976765569201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_55
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 127
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caffe46c2fbec4dd0800000000000000
+      internalID: -2500364265155788884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_56
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 147
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fa4153d3a96e0c0800000000000000
+      internalID: -4546777186109706440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_57
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 116
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ea81c9d2ae4c060800000000000000
+      internalID: 6972955604689661541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_58
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 124
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fdd752e007c5c90800000000000000
+      internalID: -7179740499874554091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_59
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 114
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81eed07ccaff8d240800000000000000
+      internalID: 4816880919011782168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_60
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 126
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be3a5abc125a7cb0800000000000000
+      internalID: -4865486164081361227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_61
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 73
+        width: 34
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32647674f86cbc960800000000000000
+      internalID: 7623405112935269923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_62
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 122
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e458cc8c8949e850800000000000000
+      internalID: 6406732812917429477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_63
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 116
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48accd03038a01a40800000000000000
+      internalID: 5336950483365710468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_64
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 101
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e54abc8541a42ac0800000000000000
+      internalID: -3880799658800691735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_65
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 94
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da395003aace3f90800000000000000
+      internalID: -6971912371688621351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_66
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 103
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ae182f90801d030800000000000000
+      internalID: 3517601622769396277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_67
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 111
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f55396d8a04f64f0800000000000000
+      internalID: -833376312141589004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_68
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 84
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542c6766ff7f3eca0800000000000000
+      internalID: -5988670403164847547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_69
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 76
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a737a0a56347e7a0800000000000000
+      internalID: -6348031045989353566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_70
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 63
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f117fcf745a675d60800000000000000
+      internalID: 7878882984262070559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_71
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 61
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a05b72aaf21def0800000000000000
+      internalID: -85234510086206975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_72
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 40
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed83a2ee5dab8790800000000000000
+      internalID: -7526731729178751511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_73
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 64
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749d7e5b3e3f149f0800000000000000
+      internalID: -485839125444306617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_74
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 45
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ca13f061109e850800000000000000
+      internalID: 6406653139167063199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_75
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 63
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2818445f55cae9810800000000000000
+      internalID: 1774044788417659266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_76
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 50
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919eb3f3187a81350800000000000000
+      internalID: 5987719878142585113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_77
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 26
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987fc275280285720800000000000000
+      internalID: 2835051709610129289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_78
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 27
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b01567d95773880800000000000000
+      internalID: -8631300841676928204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_79
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 30
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a07ad2b9b561450800000000000000
+      internalID: 6059131070717561478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_80
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 12
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e984f6bd775d5a0800000000000000
+      internalID: -6497155103063499156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_roket_81
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 8
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e69fa8b8550f32b0800000000000000
+      internalID: -5602753532811831577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      peluruh_roket_0: -7578717428118299479
+      peluruh_roket_1: 669976124915025104
+      peluruh_roket_10: -7705003998841947467
+      peluruh_roket_11: -8620867315087354561
+      peluruh_roket_12: 1662848486448045130
+      peluruh_roket_13: 1951082213486933113
+      peluruh_roket_14: -3839021861850337910
+      peluruh_roket_15: 1184328330792840807
+      peluruh_roket_16: -1204197192831577535
+      peluruh_roket_17: 180359810077289490
+      peluruh_roket_18: -6211354273019648061
+      peluruh_roket_19: -5119291650884052446
+      peluruh_roket_2: -697319532791663060
+      peluruh_roket_20: 1319241012217927118
+      peluruh_roket_21: -7698294077838592871
+      peluruh_roket_22: -7712402639865941025
+      peluruh_roket_23: -597100321162488095
+      peluruh_roket_24: 3027321479028483813
+      peluruh_roket_25: 1842558600243949049
+      peluruh_roket_26: 1154144232225180651
+      peluruh_roket_27: 8122621902806642041
+      peluruh_roket_28: 8952616577349907761
+      peluruh_roket_29: -2835092878668916584
+      peluruh_roket_3: -8127198033549140487
+      peluruh_roket_30: 7675506742683415263
+      peluruh_roket_31: -3394659125894593120
+      peluruh_roket_32: -5240478618810576237
+      peluruh_roket_33: 1255937033734697363
+      peluruh_roket_34: -8213190181941700924
+      peluruh_roket_35: -17456088645494890
+      peluruh_roket_36: -7323157939779870265
+      peluruh_roket_37: 313377341105523414
+      peluruh_roket_38: 7283967147275042761
+      peluruh_roket_39: -4465967250042751116
+      peluruh_roket_4: 6435383410422407392
+      peluruh_roket_40: -3824098327422324926
+      peluruh_roket_41: -2585454180068435700
+      peluruh_roket_42: -7583216868227109598
+      peluruh_roket_43: 1842648425562303629
+      peluruh_roket_44: 5430201690158788900
+      peluruh_roket_45: -3666878252184976874
+      peluruh_roket_46: 910328133400061931
+      peluruh_roket_47: -2600248515965939494
+      peluruh_roket_48: 7314353765601850964
+      peluruh_roket_49: 5120278404893286231
+      peluruh_roket_5: 6259961426959119032
+      peluruh_roket_50: 743946595531834561
+      peluruh_roket_51: 1179413685607175752
+      peluruh_roket_52: -8656190226851242618
+      peluruh_roket_53: 6676586252438302639
+      peluruh_roket_54: 5898183976765569201
+      peluruh_roket_55: -2500364265155788884
+      peluruh_roket_56: -4546777186109706440
+      peluruh_roket_57: 6972955604689661541
+      peluruh_roket_58: -7179740499874554091
+      peluruh_roket_59: 4816880919011782168
+      peluruh_roket_6: -9179246751722828709
+      peluruh_roket_60: -4865486164081361227
+      peluruh_roket_61: 7623405112935269923
+      peluruh_roket_62: 6406732812917429477
+      peluruh_roket_63: 5336950483365710468
+      peluruh_roket_64: -3880799658800691735
+      peluruh_roket_65: -6971912371688621351
+      peluruh_roket_66: 3517601622769396277
+      peluruh_roket_67: -833376312141589004
+      peluruh_roket_68: -5988670403164847547
+      peluruh_roket_69: -6348031045989353566
+      peluruh_roket_7: 5488598182936198997
+      peluruh_roket_70: 7878882984262070559
+      peluruh_roket_71: -85234510086206975
+      peluruh_roket_72: -7526731729178751511
+      peluruh_roket_73: -485839125444306617
+      peluruh_roket_74: 6406653139167063199
+      peluruh_roket_75: 1774044788417659266
+      peluruh_roket_76: 5987719878142585113
+      peluruh_roket_77: 2835051709610129289
+      peluruh_roket_78: -8631300841676928204
+      peluruh_roket_79: 6059131070717561478
+      peluruh_roket_8: 3424271673738942759
+      peluruh_roket_80: -6497155103063499156
+      peluruh_roket_81: -5602753532811831577
+      peluruh_roket_9: 6768726970328719968
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

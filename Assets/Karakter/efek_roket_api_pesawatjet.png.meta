@@ -1,0 +1,1211 @@
+fileFormatVersion: 2
+guid: dd0cf6befee92d94a85c4795c2192589
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4164153837474860197
+    second: efek_roket_api_pesawatjet_0
+  - first:
+      213: -4541873076551347362
+    second: efek_roket_api_pesawatjet_1
+  - first:
+      213: -8049984573492777139
+    second: efek_roket_api_pesawatjet_2
+  - first:
+      213: -5123139667274536935
+    second: efek_roket_api_pesawatjet_3
+  - first:
+      213: -8193825999511974452
+    second: efek_roket_api_pesawatjet_4
+  - first:
+      213: 8283341890936164993
+    second: efek_roket_api_pesawatjet_5
+  - first:
+      213: -6362644268337560496
+    second: efek_roket_api_pesawatjet_6
+  - first:
+      213: -6362076618525471564
+    second: efek_roket_api_pesawatjet_7
+  - first:
+      213: -3185557528892710740
+    second: efek_roket_api_pesawatjet_8
+  - first:
+      213: -7366453219692588914
+    second: efek_roket_api_pesawatjet_9
+  - first:
+      213: 5424847921571187985
+    second: efek_roket_api_pesawatjet_10
+  - first:
+      213: 6554472950479539214
+    second: efek_roket_api_pesawatjet_11
+  - first:
+      213: 2336127185430644549
+    second: efek_roket_api_pesawatjet_12
+  - first:
+      213: -6750083913680986852
+    second: efek_roket_api_pesawatjet_13
+  - first:
+      213: -8664009040048374183
+    second: efek_roket_api_pesawatjet_14
+  - first:
+      213: 314370951087067694
+    second: efek_roket_api_pesawatjet_15
+  - first:
+      213: 8437102275174512912
+    second: efek_roket_api_pesawatjet_16
+  - first:
+      213: -8704548906216677485
+    second: efek_roket_api_pesawatjet_17
+  - first:
+      213: -5328905203147024420
+    second: efek_roket_api_pesawatjet_18
+  - first:
+      213: -119285306302361191
+    second: efek_roket_api_pesawatjet_19
+  - first:
+      213: -115471984724663222
+    second: efek_roket_api_pesawatjet_20
+  - first:
+      213: -1466791219976177891
+    second: efek_roket_api_pesawatjet_21
+  - first:
+      213: 4205129939590741804
+    second: efek_roket_api_pesawatjet_22
+  - first:
+      213: 911628506274595425
+    second: efek_roket_api_pesawatjet_23
+  - first:
+      213: -6908298193844779303
+    second: efek_roket_api_pesawatjet_24
+  - first:
+      213: -1658952438442140085
+    second: efek_roket_api_pesawatjet_25
+  - first:
+      213: 432089386298785752
+    second: efek_roket_api_pesawatjet_26
+  - first:
+      213: -2331892953927110422
+    second: efek_roket_api_pesawatjet_27
+  - first:
+      213: 6940830429083630649
+    second: efek_roket_api_pesawatjet_28
+  - first:
+      213: 7004472280996344097
+    second: efek_roket_api_pesawatjet_29
+  - first:
+      213: 3859113687220138869
+    second: efek_roket_api_pesawatjet_30
+  - first:
+      213: -3134258424483791677
+    second: efek_roket_api_pesawatjet_31
+  - first:
+      213: -7444826244781358061
+    second: efek_roket_api_pesawatjet_32
+  - first:
+      213: 3875798796399185214
+    second: efek_roket_api_pesawatjet_33
+  - first:
+      213: -432372943731084494
+    second: efek_roket_api_pesawatjet_34
+  - first:
+      213: -2126319651688347731
+    second: efek_roket_api_pesawatjet_35
+  - first:
+      213: -5655622749714656317
+    second: efek_roket_api_pesawatjet_36
+  - first:
+      213: -8506949350202648056
+    second: efek_roket_api_pesawatjet_37
+  - first:
+      213: -2694158966072077645
+    second: efek_roket_api_pesawatjet_38
+  - first:
+      213: 1491781116901827651
+    second: efek_roket_api_pesawatjet_39
+  - first:
+      213: -48845654901615030
+    second: efek_roket_api_pesawatjet_40
+  - first:
+      213: -7692157997565290497
+    second: efek_roket_api_pesawatjet_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_0
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 621
+        width: 59
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b533b3fb524f536c0800000000000000
+      internalID: -4164153837474860197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_1
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 662
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e531f31308608f0c0800000000000000
+      internalID: -4541873076551347362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_2
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 662
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4fa6995ea5b84090800000000000000
+      internalID: -8049984573492777139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_3
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 615
+        width: 68
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918636dbd93f6e8b0800000000000000
+      internalID: -5123139667274536935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_4
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 670
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd8abb8aaea94e80800000000000000
+      internalID: -8193825999511974452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_5
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 666
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182dc52109754f270800000000000000
+      internalID: 8283341890936164993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_6
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 612
+        width: 70
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0548099afb853b7a0800000000000000
+      internalID: -6362644268337560496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_7
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 658
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc88fee50d55b7a0800000000000000
+      internalID: -6362076618525471564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_8
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 605
+        width: 81
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca067c62e40aac3d0800000000000000
+      internalID: -3185557528892710740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_9
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 606
+        width: 88
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80d0b963d915c990800000000000000
+      internalID: -7366453219692588914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_10
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 473
+        width: 59
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d44cd417ee84b40800000000000000
+      internalID: 5424847921571187985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_11
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 466
+        width: 69
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c4d3fdb6a26fa50800000000000000
+      internalID: 6554472950479539214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_12
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 462
+        width: 74
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5470abd3c479b6020800000000000000
+      internalID: 2336127185430644549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_13
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 459
+        width: 85
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d57f8a172e252a0800000000000000
+      internalID: -6750083913680986852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_14
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 458
+        width: 86
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95eb4259ea143c780800000000000000
+      internalID: -8664009040048374183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_15
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 364
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e221f33e6bedc5400800000000000000
+      internalID: 314370951087067694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_16
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 324
+        width: 55
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019ba6d41db961570800000000000000
+      internalID: 8437102275174512912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_17
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 364
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f90f273ea333780800000000000000
+      internalID: -8704548906216677485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_18
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 317
+        width: 69
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7d0b493fceb06b0800000000000000
+      internalID: -5328905203147024420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_19
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 370
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9919cea55a6385ef0800000000000000
+      internalID: -119285306302361191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_20
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 373
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a442af877d2c56ef0800000000000000
+      internalID: -115471984724663222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_21
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 314
+        width: 76
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1778a52829e4abe0800000000000000
+      internalID: -1466791219976177891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_22
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 367
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f7aab766f9b5a30800000000000000
+      internalID: 4205129939590741804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_23
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 360
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1620e93eb41c6ac00800000000000000
+      internalID: 911628506274595425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_24
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 304
+        width: 82
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6c869f46bc020a0800000000000000
+      internalID: -6908298193844779303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_25
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 306
+        width: 88
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e5367fb873af8e0800000000000000
+      internalID: -1658952438442140085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_26
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 215
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df3e8de1071ff500800000000000000
+      internalID: 432089386298785752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_27
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 174
+        width: 55
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae030fa96b373afd0800000000000000
+      internalID: -2331892953927110422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_28
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 215
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c70cb4088c25060800000000000000
+      internalID: 6940830429083630649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_29
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 223
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1217bd3ad62e43160800000000000000
+      internalID: 7004472280996344097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_30
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 168
+        width: 66
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573ba9ab3735e8530800000000000000
+      internalID: 3859113687220138869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_31
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 223
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc3e56a190e084d0800000000000000
+      internalID: -3134258424483791677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_32
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 164
+        width: 73
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3144d4989f9aea890800000000000000
+      internalID: -7444826244781358061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_33
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 159
+        width: 135
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d8240787a99c530800000000000000
+      internalID: 3875798796399185214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_34
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 160
+        width: 119
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2333b663917eff9f0800000000000000
+      internalID: -432372943731084494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_35
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 26
+        width: 56
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da70f22ea8bcd72e0800000000000000
+      internalID: -2126319651688347731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_36
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 66
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3d3abe2113381b0800000000000000
+      internalID: -5655622749714656317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_37
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 18
+        width: 72
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a5ee243ae31f980800000000000000
+      internalID: -8506949350202648056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_38
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 15
+        width: 76
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b217d2d1bc6c9ad0800000000000000
+      internalID: -2694158966072077645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_39
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 0
+        width: 95
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344a193a50fd3b410800000000000000
+      internalID: 1491781116901827651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_40
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 59
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4694cab227725ff0800000000000000
+      internalID: -48845654901615030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: efek_roket_api_pesawatjet_41
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 10
+        width: 89
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7d0f65e07ff3590800000000000000
+      internalID: -7692157997565290497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      efek_roket_api_pesawatjet_0: -4164153837474860197
+      efek_roket_api_pesawatjet_1: -4541873076551347362
+      efek_roket_api_pesawatjet_10: 5424847921571187985
+      efek_roket_api_pesawatjet_11: 6554472950479539214
+      efek_roket_api_pesawatjet_12: 2336127185430644549
+      efek_roket_api_pesawatjet_13: -6750083913680986852
+      efek_roket_api_pesawatjet_14: -8664009040048374183
+      efek_roket_api_pesawatjet_15: 314370951087067694
+      efek_roket_api_pesawatjet_16: 8437102275174512912
+      efek_roket_api_pesawatjet_17: -8704548906216677485
+      efek_roket_api_pesawatjet_18: -5328905203147024420
+      efek_roket_api_pesawatjet_19: -119285306302361191
+      efek_roket_api_pesawatjet_2: -8049984573492777139
+      efek_roket_api_pesawatjet_20: -115471984724663222
+      efek_roket_api_pesawatjet_21: -1466791219976177891
+      efek_roket_api_pesawatjet_22: 4205129939590741804
+      efek_roket_api_pesawatjet_23: 911628506274595425
+      efek_roket_api_pesawatjet_24: -6908298193844779303
+      efek_roket_api_pesawatjet_25: -1658952438442140085
+      efek_roket_api_pesawatjet_26: 432089386298785752
+      efek_roket_api_pesawatjet_27: -2331892953927110422
+      efek_roket_api_pesawatjet_28: 6940830429083630649
+      efek_roket_api_pesawatjet_29: 7004472280996344097
+      efek_roket_api_pesawatjet_3: -5123139667274536935
+      efek_roket_api_pesawatjet_30: 3859113687220138869
+      efek_roket_api_pesawatjet_31: -3134258424483791677
+      efek_roket_api_pesawatjet_32: -7444826244781358061
+      efek_roket_api_pesawatjet_33: 3875798796399185214
+      efek_roket_api_pesawatjet_34: -432372943731084494
+      efek_roket_api_pesawatjet_35: -2126319651688347731
+      efek_roket_api_pesawatjet_36: -5655622749714656317
+      efek_roket_api_pesawatjet_37: -8506949350202648056
+      efek_roket_api_pesawatjet_38: -2694158966072077645
+      efek_roket_api_pesawatjet_39: 1491781116901827651
+      efek_roket_api_pesawatjet_4: -8193825999511974452
+      efek_roket_api_pesawatjet_40: -48845654901615030
+      efek_roket_api_pesawatjet_41: -7692157997565290497
+      efek_roket_api_pesawatjet_5: 8283341890936164993
+      efek_roket_api_pesawatjet_6: -6362644268337560496
+      efek_roket_api_pesawatjet_7: -6362076618525471564
+      efek_roket_api_pesawatjet_8: -3185557528892710740
+      efek_roket_api_pesawatjet_9: -7366453219692588914
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

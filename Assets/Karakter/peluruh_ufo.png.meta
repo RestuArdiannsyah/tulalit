@@ -1,0 +1,2303 @@
+fileFormatVersion: 2
+guid: 646a91bf29ad23048bbfbfda49c859fb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7581055328086047643
+    second: peluruh_ufo_0
+  - first:
+      213: 803838001337959758
+    second: peluruh_ufo_1
+  - first:
+      213: 462510582308833323
+    second: peluruh_ufo_2
+  - first:
+      213: 2938747758757182000
+    second: peluruh_ufo_3
+  - first:
+      213: 52341472570385563
+    second: peluruh_ufo_4
+  - first:
+      213: -3828287305207874300
+    second: peluruh_ufo_5
+  - first:
+      213: 1988002581678756222
+    second: peluruh_ufo_6
+  - first:
+      213: 1307076752688499989
+    second: peluruh_ufo_7
+  - first:
+      213: 6213779002583666454
+    second: peluruh_ufo_8
+  - first:
+      213: 7913414875499383216
+    second: peluruh_ufo_9
+  - first:
+      213: 2964593454906657554
+    second: peluruh_ufo_10
+  - first:
+      213: -7773383970849613523
+    second: peluruh_ufo_11
+  - first:
+      213: -4237469330825645972
+    second: peluruh_ufo_12
+  - first:
+      213: 6003021260942759053
+    second: peluruh_ufo_13
+  - first:
+      213: -3397393365931176029
+    second: peluruh_ufo_14
+  - first:
+      213: -8378759606110788299
+    second: peluruh_ufo_15
+  - first:
+      213: -7030775333693782315
+    second: peluruh_ufo_16
+  - first:
+      213: 5592798017882330961
+    second: peluruh_ufo_17
+  - first:
+      213: 1167543908099170065
+    second: peluruh_ufo_18
+  - first:
+      213: -2013132565247556081
+    second: peluruh_ufo_19
+  - first:
+      213: -2775268893576730118
+    second: peluruh_ufo_20
+  - first:
+      213: -2416287266057109509
+    second: peluruh_ufo_21
+  - first:
+      213: -1562282878190135224
+    second: peluruh_ufo_22
+  - first:
+      213: -4939899897684861399
+    second: peluruh_ufo_23
+  - first:
+      213: -1363898278995250358
+    second: peluruh_ufo_24
+  - first:
+      213: -777271248742727260
+    second: peluruh_ufo_25
+  - first:
+      213: -1526870875582674281
+    second: peluruh_ufo_26
+  - first:
+      213: 5739725881087506637
+    second: peluruh_ufo_27
+  - first:
+      213: 6877417725916883859
+    second: peluruh_ufo_28
+  - first:
+      213: 8302492876581796798
+    second: peluruh_ufo_29
+  - first:
+      213: 6347803621220439472
+    second: peluruh_ufo_30
+  - first:
+      213: 7363359242070465354
+    second: peluruh_ufo_31
+  - first:
+      213: -5185467783770093142
+    second: peluruh_ufo_32
+  - first:
+      213: -5291214979495861672
+    second: peluruh_ufo_33
+  - first:
+      213: 1404052664201617627
+    second: peluruh_ufo_34
+  - first:
+      213: -1810783775545303601
+    second: peluruh_ufo_35
+  - first:
+      213: -3196055858290608916
+    second: peluruh_ufo_36
+  - first:
+      213: 8915691217199654557
+    second: peluruh_ufo_37
+  - first:
+      213: 2617583619994094780
+    second: peluruh_ufo_38
+  - first:
+      213: -7151900261141628006
+    second: peluruh_ufo_39
+  - first:
+      213: -5511223365642652264
+    second: peluruh_ufo_40
+  - first:
+      213: 8480534557003053076
+    second: peluruh_ufo_41
+  - first:
+      213: -1192283118743335949
+    second: peluruh_ufo_42
+  - first:
+      213: -6896008829694592475
+    second: peluruh_ufo_43
+  - first:
+      213: -6983606652951238228
+    second: peluruh_ufo_44
+  - first:
+      213: -4038907736287333508
+    second: peluruh_ufo_45
+  - first:
+      213: 6422585297268132165
+    second: peluruh_ufo_46
+  - first:
+      213: 265637136656310567
+    second: peluruh_ufo_47
+  - first:
+      213: -3539825828816695035
+    second: peluruh_ufo_48
+  - first:
+      213: 705981003363955491
+    second: peluruh_ufo_49
+  - first:
+      213: 7468977834717474669
+    second: peluruh_ufo_50
+  - first:
+      213: 8317398433623608954
+    second: peluruh_ufo_51
+  - first:
+      213: 2234490541499764867
+    second: peluruh_ufo_52
+  - first:
+      213: 2303414704415831284
+    second: peluruh_ufo_53
+  - first:
+      213: -4897834943089626445
+    second: peluruh_ufo_54
+  - first:
+      213: -6739541978503962615
+    second: peluruh_ufo_55
+  - first:
+      213: -6855095457530879780
+    second: peluruh_ufo_56
+  - first:
+      213: -8552296176737735563
+    second: peluruh_ufo_57
+  - first:
+      213: -8577908667481991262
+    second: peluruh_ufo_58
+  - first:
+      213: -2878536206674414403
+    second: peluruh_ufo_59
+  - first:
+      213: 3495135683237225460
+    second: peluruh_ufo_60
+  - first:
+      213: 9200408248602350822
+    second: peluruh_ufo_61
+  - first:
+      213: 5700860483221248617
+    second: peluruh_ufo_62
+  - first:
+      213: 3291571555234682775
+    second: peluruh_ufo_63
+  - first:
+      213: 8520478866753615724
+    second: peluruh_ufo_64
+  - first:
+      213: 7613801589487283401
+    second: peluruh_ufo_65
+  - first:
+      213: 9068656811582978556
+    second: peluruh_ufo_66
+  - first:
+      213: 3746972355478695406
+    second: peluruh_ufo_67
+  - first:
+      213: 2800842265289799642
+    second: peluruh_ufo_68
+  - first:
+      213: -2109789154487331482
+    second: peluruh_ufo_69
+  - first:
+      213: 8980810851517522528
+    second: peluruh_ufo_70
+  - first:
+      213: 8387914730039590357
+    second: peluruh_ufo_71
+  - first:
+      213: 3258935452606536211
+    second: peluruh_ufo_72
+  - first:
+      213: -6943032803950722973
+    second: peluruh_ufo_73
+  - first:
+      213: -4242151398648344523
+    second: peluruh_ufo_74
+  - first:
+      213: 4600998092278570633
+    second: peluruh_ufo_75
+  - first:
+      213: -1661909572821596848
+    second: peluruh_ufo_76
+  - first:
+      213: -6903542844434213609
+    second: peluruh_ufo_77
+  - first:
+      213: -207979105581474195
+    second: peluruh_ufo_78
+  - first:
+      213: 8467257590353177479
+    second: peluruh_ufo_79
+  - first:
+      213: -3223972850913908842
+    second: peluruh_ufo_80
+  - first:
+      213: -6576821959782513856
+    second: peluruh_ufo_81
+  - first:
+      213: 2330376222486231136
+    second: peluruh_ufo_82
+  - first:
+      213: -2806978254503925413
+    second: peluruh_ufo_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: peluruh_ufo_0
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 608
+        width: 102
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bb62d97a1553960800000000000000
+      internalID: 7581055328086047643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_1
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 595
+        width: 104
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4585be376ec72b00800000000000000
+      internalID: 803838001337959758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_2
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 721
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2880639cea2b6600800000000000000
+      internalID: 462510582308833323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_3
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 619
+        width: 69
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a7235348788c820800000000000000
+      internalID: 2938747758757182000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_4
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 591
+        width: 101
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94249fba44f9b000800000000000000
+      internalID: 52341472570385563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_5
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 612
+        width: 72
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d72f2aaf03fdac0800000000000000
+      internalID: -3828287305207874300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_6
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 437
+        width: 259
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71958da0ddc69b10800000000000000
+      internalID: 1988002581678756222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 289
+        width: 65
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d4b22a16ba32210800000000000000
+      internalID: 1307076752688499989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_8
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 471
+        width: 135
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61fc7c1b417cb3650800000000000000
+      internalID: 6213779002583666454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_9
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 287
+        width: 75
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9ce66f6e812dd60800000000000000
+      internalID: 7913414875499383216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_10
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 295
+        width: 203
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21bc8274a0a542920800000000000000
+      internalID: 2964593454906657554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_11
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 459
+        width: 78
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d291bc2b6746f1490800000000000000
+      internalID: -7773383970849613523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_12
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 470
+        width: 131
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60768d381c7135c0800000000000000
+      internalID: -4237469330825645972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_13
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 267
+        width: 94
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d845c9d08040f4350800000000000000
+      internalID: 6003021260942759053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_14
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 463
+        width: 129
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af476ddbb80ad0d0800000000000000
+      internalID: -3397393365931176029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_15
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 311
+        width: 40
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535ef53e78aa8bb80800000000000000
+      internalID: -8378759606110788299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_16
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 193
+        width: 119
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d68a9ba51bad6e90800000000000000
+      internalID: -7030775333693782315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_17
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 174
+        width: 185
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15792645a2c9d9d40800000000000000
+      internalID: 5592798017882330961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_18
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 164
+        width: 125
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f1ced9ff2f33010800000000000000
+      internalID: 1167543908099170065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_19
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 184
+        width: 109
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0606a2199aef04e0800000000000000
+      internalID: -2013132565247556081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_20
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 257
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9ea2235a34c79d0800000000000000
+      internalID: -2775268893576730118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_21
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 246
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffbd57988f977ed0800000000000000
+      internalID: -2416287266057109509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_22
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 254
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8485dc6eff7a15ae0800000000000000
+      internalID: -1562282878190135224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_23
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 271
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e518c3733f17bb0800000000000000
+      internalID: -4939899897684861399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_24
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 245
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43b8b2ddb5721de0800000000000000
+      internalID: -1363898278995250358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_25
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 273
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1c09cdae39635f0800000000000000
+      internalID: -777271248742727260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_26
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 184
+        width: 74
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a410347077fcae0800000000000000
+      internalID: -1526870875582674281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_27
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 255
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8365a474a97af40800000000000000
+      internalID: 5739725881087506637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_28
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 256
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b204dcbfe717f50800000000000000
+      internalID: 6877417725916883859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_29
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 223
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb7ed26841683370800000000000000
+      internalID: 8302492876581796798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_30
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 206
+        width: 97
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b558cae2cde71850800000000000000
+      internalID: 6347803621220439472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_31
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 255
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b1339c738ef2660800000000000000
+      internalID: 7363359242070465354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_32
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 245
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9c62246848908b0800000000000000
+      internalID: -5185467783770093142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_33
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 238
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8526cec9204d196b0800000000000000
+      internalID: -5291214979495861672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_34
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 246
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0ada785723c7310800000000000000
+      internalID: 1404052664201617627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_35
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 220
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcdd49500cdced6e0800000000000000
+      internalID: -1810783775545303601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_36
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 237
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4384c512455a3d0800000000000000
+      internalID: -3196055858290608916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_37
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 232
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d966148bce5eabb70800000000000000
+      internalID: 8915691217199654557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_38
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 237
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc01af0f66835420800000000000000
+      internalID: 2617583619994094780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_39
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 213
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b31a9da985fbc90800000000000000
+      internalID: -7151900261141628006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_40
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 224
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89579057c833483b0800000000000000
+      internalID: -5511223365642652264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_41
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 192
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418779f6f39e0b570800000000000000
+      internalID: 8480534557003053076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_42
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 230
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbcb9b02d8247fe0800000000000000
+      internalID: -1192283118743335949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_43
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 236
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ab81a81847c40a0800000000000000
+      internalID: -6896008829694592475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_44
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 165
+        width: 56
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca969c7ffbe351f90800000000000000
+      internalID: -6983606652951238228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_45
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 236
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73340a10dae2f7c0800000000000000
+      internalID: -4038907736287333508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_46
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 236
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549405fac4b912950800000000000000
+      internalID: 6422585297268132165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_47
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 233
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7212d81819bbfa300800000000000000
+      internalID: 265637136656310567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_48
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 230
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501d0aad92300eec0800000000000000
+      internalID: -3539825828816695035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_49
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 204
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323beab6bf52cc900800000000000000
+      internalID: 705981003363955491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_50
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 215
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fe991b4c327a760800000000000000
+      internalID: 7468977834717474669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_51
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 213
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e8683dec55d6370800000000000000
+      internalID: 8317398433623608954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_52
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 216
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38050140f41820f10800000000000000
+      internalID: 2234490541499764867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_53
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 156
+        width: 41
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4fd1b387f57ff10800000000000000
+      internalID: 2303414704415831284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_54
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 194
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2b5a0b115670cb0800000000000000
+      internalID: -4897834943089626445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_55
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 202
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900207637465872a0800000000000000
+      internalID: -6739541978503962615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_56
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 196
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd06a70500fcdd0a0800000000000000
+      internalID: -6855095457530879780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_57
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 190
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57cad9370f3205980800000000000000
+      internalID: -8552296176737735563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_58
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 200
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7ddfeb38525f880800000000000000
+      internalID: -8577908667481991262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_59
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 195
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4321832926d08d0800000000000000
+      internalID: -2878536206674414403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_60
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 193
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3a529c267318030800000000000000
+      internalID: 3495135683237225460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_61
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 155
+        width: 30
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e454866e8a6eaf70800000000000000
+      internalID: 9200408248602350822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_62
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 191
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ad670b7668d1f40800000000000000
+      internalID: 5700860483221248617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_63
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 190
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7971b86d3e20ead20800000000000000
+      internalID: 3291571555234682775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_64
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 183
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c677219c262de3670800000000000000
+      internalID: 8520478866753615724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_65
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 185
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cca1bbb438a9a960800000000000000
+      internalID: 7613801589487283401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_66
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 0
+        width: 214
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9745482575add70800000000000000
+      internalID: 9068656811582978556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_67
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 0
+        width: 172
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed2487418beff330800000000000000
+      internalID: 3746972355478695406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_68
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 168
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7bf7663379ed620800000000000000
+      internalID: 2800842265289799642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_69
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 173
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6659fcf21f588b2e0800000000000000
+      internalID: -2109789154487331482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_70
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 179
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062eca713ef32ac70800000000000000
+      internalID: 8980810851517522528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_71
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 167
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ddb642810cd76470800000000000000
+      internalID: 8387914730039590357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_72
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 159
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a1a8e07801a3d20800000000000000
+      internalID: 3258935452606536211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_73
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 0
+        width: 181
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36002a8537465af90800000000000000
+      internalID: -6943032803950722973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_74
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 29
+        width: 154
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530932067c9d025c0800000000000000
+      internalID: -4242151398648344523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_75
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 26
+        width: 148
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e938643670adf30800000000000000
+      internalID: 4600998092278570633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_76
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 154
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055c5277c06bfe8e0800000000000000
+      internalID: -1661909572821596848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_77
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 8
+        width: 135
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7151fc90c50b130a0800000000000000
+      internalID: -6903542844434213609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_78
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 85
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6edc1bfa1c1d1df0800000000000000
+      internalID: -207979105581474195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_79
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 87
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b2bbebaedb18570800000000000000
+      internalID: 8467257590353177479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_80
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 54
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697e5cff5c52243d0800000000000000
+      internalID: -3223972850913908842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_81
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 67
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043cc28e54f6ab4a0800000000000000
+      internalID: -6576821959782513856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_82
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 12
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068fe46d3d8275020800000000000000
+      internalID: 2330376222486231136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: peluruh_ufo_83
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 6
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b592c08462c9b09d0800000000000000
+      internalID: -2806978254503925413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      peluruh_ufo_0: 7581055328086047643
+      peluruh_ufo_1: 803838001337959758
+      peluruh_ufo_10: 2964593454906657554
+      peluruh_ufo_11: -7773383970849613523
+      peluruh_ufo_12: -4237469330825645972
+      peluruh_ufo_13: 6003021260942759053
+      peluruh_ufo_14: -3397393365931176029
+      peluruh_ufo_15: -8378759606110788299
+      peluruh_ufo_16: -7030775333693782315
+      peluruh_ufo_17: 5592798017882330961
+      peluruh_ufo_18: 1167543908099170065
+      peluruh_ufo_19: -2013132565247556081
+      peluruh_ufo_2: 462510582308833323
+      peluruh_ufo_20: -2775268893576730118
+      peluruh_ufo_21: -2416287266057109509
+      peluruh_ufo_22: -1562282878190135224
+      peluruh_ufo_23: -4939899897684861399
+      peluruh_ufo_24: -1363898278995250358
+      peluruh_ufo_25: -777271248742727260
+      peluruh_ufo_26: -1526870875582674281
+      peluruh_ufo_27: 5739725881087506637
+      peluruh_ufo_28: 6877417725916883859
+      peluruh_ufo_29: 8302492876581796798
+      peluruh_ufo_3: 2938747758757182000
+      peluruh_ufo_30: 6347803621220439472
+      peluruh_ufo_31: 7363359242070465354
+      peluruh_ufo_32: -5185467783770093142
+      peluruh_ufo_33: -5291214979495861672
+      peluruh_ufo_34: 1404052664201617627
+      peluruh_ufo_35: -1810783775545303601
+      peluruh_ufo_36: -3196055858290608916
+      peluruh_ufo_37: 8915691217199654557
+      peluruh_ufo_38: 2617583619994094780
+      peluruh_ufo_39: -7151900261141628006
+      peluruh_ufo_4: 52341472570385563
+      peluruh_ufo_40: -5511223365642652264
+      peluruh_ufo_41: 8480534557003053076
+      peluruh_ufo_42: -1192283118743335949
+      peluruh_ufo_43: -6896008829694592475
+      peluruh_ufo_44: -6983606652951238228
+      peluruh_ufo_45: -4038907736287333508
+      peluruh_ufo_46: 6422585297268132165
+      peluruh_ufo_47: 265637136656310567
+      peluruh_ufo_48: -3539825828816695035
+      peluruh_ufo_49: 705981003363955491
+      peluruh_ufo_5: -3828287305207874300
+      peluruh_ufo_50: 7468977834717474669
+      peluruh_ufo_51: 8317398433623608954
+      peluruh_ufo_52: 2234490541499764867
+      peluruh_ufo_53: 2303414704415831284
+      peluruh_ufo_54: -4897834943089626445
+      peluruh_ufo_55: -6739541978503962615
+      peluruh_ufo_56: -6855095457530879780
+      peluruh_ufo_57: -8552296176737735563
+      peluruh_ufo_58: -8577908667481991262
+      peluruh_ufo_59: -2878536206674414403
+      peluruh_ufo_6: 1988002581678756222
+      peluruh_ufo_60: 3495135683237225460
+      peluruh_ufo_61: 9200408248602350822
+      peluruh_ufo_62: 5700860483221248617
+      peluruh_ufo_63: 3291571555234682775
+      peluruh_ufo_64: 8520478866753615724
+      peluruh_ufo_65: 7613801589487283401
+      peluruh_ufo_66: 9068656811582978556
+      peluruh_ufo_67: 3746972355478695406
+      peluruh_ufo_68: 2800842265289799642
+      peluruh_ufo_69: -2109789154487331482
+      peluruh_ufo_7: 1307076752688499989
+      peluruh_ufo_70: 8980810851517522528
+      peluruh_ufo_71: 8387914730039590357
+      peluruh_ufo_72: 3258935452606536211
+      peluruh_ufo_73: -6943032803950722973
+      peluruh_ufo_74: -4242151398648344523
+      peluruh_ufo_75: 4600998092278570633
+      peluruh_ufo_76: -1661909572821596848
+      peluruh_ufo_77: -6903542844434213609
+      peluruh_ufo_78: -207979105581474195
+      peluruh_ufo_79: 8467257590353177479
+      peluruh_ufo_8: 6213779002583666454
+      peluruh_ufo_80: -3223972850913908842
+      peluruh_ufo_81: -6576821959782513856
+      peluruh_ufo_82: 2330376222486231136
+      peluruh_ufo_83: -2806978254503925413
+      peluruh_ufo_9: 7913414875499383216
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
